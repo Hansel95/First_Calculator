@@ -1,4 +1,4 @@
-Absolutely! Here's the full README content in plain text — ready for copy-pasting:
+
 
  My Basic Calculator
 
